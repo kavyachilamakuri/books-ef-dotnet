@@ -1,0 +1,6 @@
+@my_books_dotnet_ef_HostAddress = http://localhost:5108
+
+GET {{my_books_dotnet_ef_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
